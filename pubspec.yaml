@@ -1,0 +1,36 @@
+name: weather_test_app
+description: A production-ready weather application with modular clean architecture.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  equatable: ^2.1.0
+  dio: ^5.10.0
+  dartz: ^0.10.0
+  get_it: ^9.2.1
+  logger: ^2.7.0
+  json_annotation: ^4.8.1
+  freezed_annotation: ^2.3.0
+  go_router: ^17.3.0
+  shared_preferences: ^2.5.5
+  connectivity_plus: ^6.1.1
+  internet_connection_checker: ^3.0.1
+  cached_network_image: ^3.4.1
+  flutter_secure_storage: ^10.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.0
+  json_serializable: ^6.6.2
+  freezed: ^2.3.0
+  mocktail: ^1.0.5
+
+flutter:
+  uses-material-design: true
