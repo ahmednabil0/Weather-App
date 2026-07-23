@@ -193,31 +193,25 @@ The application searches using the city entered by the user and displays the lat
 
 ## Home
 
-(Add Screenshot)
+<img width="1080" height="2400" alt="Screenshot_1784820372" src="https://github.com/user-attachments/assets/c3024893-1e45-45c3-a54a-42c23fde3b32" />
 
 ---
 
 ## Search Result
 
-(Add Screenshot)
-
----
-
-## Loading
-
-(Add Screenshot)
+<img width="1080" height="2400" alt="Screenshot_1784821783" src="https://github.com/user-attachments/assets/29b819f8-4b96-4855-97df-72fbd1fdf84c" />
 
 ---
 
 ## Error State
 
-(Add Screenshot)
+<img width="1080" height="2400" alt="Screenshot_1784820889" src="https://github.com/user-attachments/assets/1c966c86-f73c-491c-969a-e9ed6291df0e" />
 
 ---
 
 ## Offline Cached Data
 
-(Add Screenshot)
+<img width="1080" height="2400" alt="Screenshot_1784821783" src="https://github.com/user-attachments/assets/29b819f8-4b96-4855-97df-72fbd1fdf84c" />
 
 ---
 
@@ -271,7 +265,7 @@ Flutter Developer
 ---
 
 > This project demonstrates not only the required functionality but also how a simple application can be engineered using enterprise-level Flutter architecture and modern software development best practices.
-<img width="1080" height="2400" alt="Screenshot_1784821783" src="https://github.com/user-attachments/assets/29b819f8-4b96-4855-97df-72fbd1fdf84c" />
-<img width="1080" height="2400" alt="Screenshot_1784820889" src="https://github.com/user-attachments/assets/1c966c86-f73c-491c-969a-e9ed6291df0e" />
-<img width="1080" height="2400" alt="Screenshot_1784820372" src="https://github.com/user-attachments/assets/c3024893-1e45-45c3-a54a-42c23fde3b32" />
-<img width="1080" height="2400" alt="Screenshot_1784820368" src="https://github.com/user-attachments/assets/1fdc5af6-abf4-44ca-a4c1-a1c0cc917f61" />
+
+
+
+
